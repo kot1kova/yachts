@@ -109,4 +109,140 @@ legend {
 
 body {
   font-family: "Gilroy";
+}
+
+.main {
+  overflow-y: hidden;
+  position: relative;
+}
+
+.container {
+  max-width: 1260px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+}
+.header__inner {
+  padding: 30px 20px;
+}
+.header__wrapper {
+  display: flex;
+  align-items: center;
+  min-height: 24px;
+}
+.header__menu {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.header__line {
+  display: block;
+  margin-bottom: 3px;
+  width: 24px;
+  height: 2px;
+  background-color: #3b3b3b;
+}
+.header__toggle.active {
+  width: 24px;
+  height: 24px;
+}
+.header__toggle.active .header__line {
+  margin: 0;
+}
+.header__toggle.active .header__line:nth-child(1) {
+  position: relative;
+  top: 1px;
+  transform: rotate(45deg);
+}
+.header__toggle.active .header__line:nth-child(2) {
+  transform: rotate(-45deg);
+}
+.header__toggle.active .header__line:nth-child(3) {
+  display: none;
+}
+.header__list {
+  display: none;
+  position: absolute;
+  top: 3px;
+  left: 40px;
+  width: 100%;
+  gap: 40px;
+}
+.header__list.active {
+  display: flex;
+  align-items: center;
+}
+.header__link {
+  color: #3b3b3b;
+  text-transform: capitalize;
+  font-size: 16px;
+  font-weight: 300;
+}
+.header__logo {
+  margin: 0 auto;
+}
+.header__select {
+  display: none;
+  background-color: #fff;
+}
+.header__select.open {
+  display: block;
+  position: absolute;
+}
+.header__select-lang {
+  display: block;
+  color: #3b3b3b;
+  margin-top: 5px;
+}
+
+.hero {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.hero__wrapper {
+  padding: 350px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.hero__title {
+  max-width: 440px;
+  width: 100%;
+  text-transform: uppercase;
+  font-size: 20px;
+  font-weight: 500;
+}
+.hero__link {
+  text-decoration: underline !important;
+  color: #000;
+}
+.hero__link:hover svg {
+  position: relative;
+  animation: animation-arrow 1s infinite ease;
+}
+@keyframes animation-arrow {
+  0% {
+    top: 0;
+    left: 0;
+  }
+  50% {
+    left: 5px;
+  }
+  100% {
+    left: 0;
+  }
+}
+.hero__link svg {
+  width: 12px;
+  height: 12px;
 }/*# sourceMappingURL=main.css.map */
