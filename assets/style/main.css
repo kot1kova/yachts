@@ -190,9 +190,11 @@ body {
 .header__logo {
   margin: 0 auto;
 }
+.header__lang {
+  font-weight: 300;
+}
 .header__select {
   display: none;
-  background-color: #fff;
 }
 .header__select.open {
   display: block;
@@ -205,6 +207,7 @@ body {
 }
 
 .hero {
+  background-color: #cacaca;
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
